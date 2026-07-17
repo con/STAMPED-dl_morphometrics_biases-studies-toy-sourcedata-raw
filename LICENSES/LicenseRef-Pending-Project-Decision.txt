@@ -1,0 +1,9 @@
+Project license decision pending
+
+No copyright license is granted for files carrying
+LicenseRef-Pending-Project-Decision. Copyright and other rights remain with the
+respective copyright holders. Public availability of the dataset does not by
+itself grant permission to copy, modify, or redistribute those files.
+
+This custom LicenseRef exists to make the current legal state explicit and
+machine-readable while the repository owner selects final licenses.
