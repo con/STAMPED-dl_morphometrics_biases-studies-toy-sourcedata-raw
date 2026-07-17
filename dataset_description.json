@@ -2,7 +2,7 @@
   "Name": "STAMPED Phase 1 Empty Toy Raw Dataset",
   "BIDSVersion": "1.11.1",
   "DatasetType": "raw",
-  "License": "LicenseRef-Pending-Project-Decision",
+  "License": "MIT",
   "Authors": [
     "STAMPED-dl_morphometrics_biases contributors"
   ]

@@ -4,4 +4,4 @@ version = 1
 path = "**"
 precedence = "override"
 SPDX-FileCopyrightText = "2026 STAMPED-dl_morphometrics_biases contributors"
-SPDX-License-Identifier = "LicenseRef-Pending-Project-Decision"
+SPDX-License-Identifier = "MIT"
