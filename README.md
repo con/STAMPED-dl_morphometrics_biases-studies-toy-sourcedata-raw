@@ -1,6 +1,8 @@
-# Phase 1 empty toy raw BIDS dataset
+# Synthetic toy raw BIDS dataset
 
-This independent DataLad dataset is deliberately metadata-only. It contains no
-participants, scans, identifiers, or scientific payload. Phase 3 replaces this
-engineering fixture with a pinned redistributable raw BIDS input before any toy
-BABS execution.
+This independent DataLad dataset contains one deterministic synthetic subject
+for the Phase 3 BABS campaign. It contains no human observations or identifiers.
+`code/generate_fixture.py` creates the exact tiny NIfTI payload using only the
+Python standard library; DataLad records the invocation and resulting content.
+
+The fixture is engineering test data, not a scientifically meaningful image.

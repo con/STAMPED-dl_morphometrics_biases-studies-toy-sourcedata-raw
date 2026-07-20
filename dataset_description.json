@@ -1,9 +1,15 @@
 {
-  "Name": "STAMPED Phase 1 Empty Toy Raw Dataset",
+  "Name": "STAMPED Synthetic Toy Raw Dataset",
   "BIDSVersion": "1.11.1",
   "DatasetType": "raw",
   "License": "MIT",
   "Authors": [
     "STAMPED-dl_morphometrics_biases contributors"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "generate_fixture.py",
+      "Version": "1"
+    }
   ]
 }
