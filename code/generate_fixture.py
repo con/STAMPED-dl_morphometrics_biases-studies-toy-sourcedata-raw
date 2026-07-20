@@ -32,7 +32,7 @@ def generate() -> None:
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     with OUTPUT.open("wb") as raw_stream:
-        with gzip.GzipFile(fileobj=raw_stream, mode="wb", mtime=0) as stream:
+        with gzip.GzipFile(filename="", fileobj=raw_stream, mode="wb", mtime=0) as stream:
             stream.write(header)
             stream.write(b"\0\0\0\0")  # extension flag through vox_offset
             stream.write(bytes(range(8)))
